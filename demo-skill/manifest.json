@@ -1,0 +1,27 @@
+{
+  "status": "DRAFT_REQUIRES_REVIEW",
+  "candidate_id": "4ddc66ef10451789",
+  "kind": "skill",
+  "original_sha256": {
+    ".claude/agents/design.md": "94bca6f391d15800fdb4b8d20326196cff091882c378bf899759336324b0ceba",
+    ".claude/agents/test.md": "0756b1236de88645754d9d8055f902ca6efb94655828e53893a1498a8eaa101b"
+  },
+  "changed_files": [
+    ".claude/agents/design.md",
+    ".claude/agents/test.md"
+  ],
+  "generated_files": [
+    "skills/source-validation/SKILL.md"
+  ],
+  "candidate_sha256": {
+    "skills/source-validation/SKILL.md": "775a8a4bcde3287638f8eda0a3b9c6cc16ba361733137a12e8e581f7d1ebcbc8",
+    ".claude/agents/design.md": "1d028c3e6d7f149fe989750c5d0f913c21410375c20701ad3aa07ca64455ceac",
+    ".claude/agents/test.md": "bfb6d993ca4698a396539f564673f1621f7a279ee8ea269cc101e3645bd76ff2"
+  },
+  "review_steps": [
+    "Confirm target harness skill discovery and activation.",
+    "Compare canonical content against all source sections; preserve unique requirements and security constraints.",
+    "Run held-out baseline/candidate evaluations and inspect permissions before applying.",
+    "Human approval required; source not modified."
+  ]
+}

@@ -1,0 +1,8 @@
+--- a/.claude/agents/design.md
++++ b/.claude/agents/design.md
+@@ -8,4 +8,4 @@
+ For every material claim, record the source file and the relevant section. Separate verified observations from assumptions. If evidence is missing, state the uncertainty and ask for the missing artifact rather than inventing details. Confirm that the final response addresses the original request.
+ 
+ ## Calculations
+-Ask the LLM to calculate totals from the input list.
++Call the registered deterministic sum_numbers function using its documented contract. If unavailable, stop and report the missing function.

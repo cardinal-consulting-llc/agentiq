@@ -1,0 +1,22 @@
+--- a/.claude/agents/auditor.md
++++ b/.claude/agents/auditor.md
+@@ -2,7 +2,8 @@
+ name: auditor
+ ---
+ ## Corroboration
+-Validate every material assertion and document the source file and relevant section. Separate verified observations from assumptions. When a source is absent, state the uncertainty and request the absent artifact instead of fabricating details. Validate that the final response addresses the original request.
++
++Load and follow the corroborate-evidence skill when this section applies. If unavailable, stop and report the missing capability.
+ 
+ ## Tool usage
+ Use the evidence-validation skill when reviewing.
+--- a/.claude/agents/test.md
++++ b/.claude/agents/test.md
+@@ -5,4 +5,6 @@
+ Identify impacted acceptance criteria and write relevant positive and negative test scenarios.
+ 
+ ## Evidence validation
+-For every material claim, record the source file and the relevant section. Separate verified observations from assumptions. If evidence is missing, state the uncertainty and ask for the missing artifact rather than inventing details. Confirm that the final response addresses the original request.
++
++Load and follow the corroborate-evidence skill when this section applies. If unavailable, stop and report the missing capability.
++

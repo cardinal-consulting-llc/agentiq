@@ -1,0 +1,24 @@
+{
+  "status": "DRAFT_REQUIRES_REVIEW",
+  "candidate_id": "a6634bbe4ebc008a",
+  "kind": "function",
+  "original_sha256": {
+    ".claude/agents/design.md": "94bca6f391d15800fdb4b8d20326196cff091882c378bf899759336324b0ceba"
+  },
+  "changed_files": [
+    ".claude/agents/design.md"
+  ],
+  "generated_files": [
+    "functions/deterministic.py"
+  ],
+  "candidate_sha256": {
+    "functions/deterministic.py": "55fbaabb0d70366e6f115e0f23c47cce6c74a448e15e81b4fda9854470653b45",
+    ".claude/agents/design.md": "011267e590f2ec77fea3e8aa85bf37af6cf0d0cec0a9495c3200f706a50a005c"
+  },
+  "review_steps": [
+    "Register and authorize the deterministic function in the target harness.",
+    "Verify the input/output contract: list of finite numbers -> sum; reject bool/non-numeric",
+    "Run held-out baseline/candidate evaluations and inspect permissions before applying.",
+    "Human approval required; source not modified."
+  ]
+}

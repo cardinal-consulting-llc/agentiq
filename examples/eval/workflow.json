@@ -1,0 +1,1 @@
+{"steps":[{"id":"total","operation":"sum_numbers","from":"input"}],"output":"total"}

@@ -1,0 +1,27 @@
+{
+  "status": "DRAFT_REQUIRES_REVIEW",
+  "candidate_id": "766de3c1f4507f92",
+  "kind": "semantic-skill",
+  "original_sha256": {
+    ".claude/agents/auditor.md": "32f1a24e133b687f1680d429244f79eb4af09a9b84d5d6468e7b535a74778615",
+    ".claude/agents/test.md": "0756b1236de88645754d9d8055f902ca6efb94655828e53893a1498a8eaa101b"
+  },
+  "changed_files": [
+    ".claude/agents/auditor.md",
+    ".claude/agents/test.md"
+  ],
+  "generated_files": [
+    "skills/corroborate-evidence/SKILL.md"
+  ],
+  "candidate_sha256": {
+    "skills/corroborate-evidence/SKILL.md": "94db7840341131cea8e0e8d5a8bfea2094022b981bc37255cee980d60a22ef84",
+    ".claude/agents/auditor.md": "a8860e74f8ef4cc09563413d3abff9351a3659c4a709375d879b9348eaec30dc",
+    ".claude/agents/test.md": "4fd1b8a038355046375291ad258366d39741cad149575f6724e452ecd7b1d205"
+  },
+  "review_steps": [
+    "Confirm target harness skill discovery and activation.",
+    "Compare canonical content against all source sections; preserve unique requirements and security constraints.",
+    "Run held-out baseline/candidate evaluations and inspect permissions before applying.",
+    "Human approval required; source not modified."
+  ]
+}

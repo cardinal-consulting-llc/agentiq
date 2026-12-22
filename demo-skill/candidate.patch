@@ -1,0 +1,22 @@
+--- a/.claude/agents/design.md
++++ b/.claude/agents/design.md
+@@ -5,7 +5,8 @@
+ Assess the requested design and identify the system interfaces, data dependencies and implementation constraints.
+ 
+ ## Evidence validation
+-For every material claim, record the source file and the relevant section. Separate verified observations from assumptions. If evidence is missing, state the uncertainty and ask for the missing artifact rather than inventing details. Confirm that the final response addresses the original request.
++
++Load and follow the source-validation skill when this section applies. If unavailable, stop and report the missing capability.
+ 
+ ## Calculations
+ Ask the LLM to calculate totals from the input list.
+--- a/.claude/agents/test.md
++++ b/.claude/agents/test.md
+@@ -5,4 +5,6 @@
+ Identify impacted acceptance criteria and write relevant positive and negative test scenarios.
+ 
+ ## Evidence validation
+-For every material claim, record the source file and the relevant section. Separate verified observations from assumptions. If evidence is missing, state the uncertainty and ask for the missing artifact rather than inventing details. Confirm that the final response addresses the original request.
++
++Load and follow the source-validation skill when this section applies. If unavailable, stop and report the missing capability.
++

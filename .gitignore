@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.agentiq/
+my-report/
+my-extraction/
