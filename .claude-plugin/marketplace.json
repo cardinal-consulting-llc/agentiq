@@ -1,0 +1,7 @@
+{
+  "name": "cardinal-consulting",
+  "owner": {"name": "Cardinal Consulting LLC", "email": "cardinalcapitaladmin@gmail.com"},
+  "plugins": [
+    {"name": "agentiq", "source": {"source": "github", "repo": "cardinal-consulting-llc/agentiq"}, "description": "Analyze and improve agent repositories with reviewable changes."}
+  ]
+}

@@ -76,3 +76,11 @@ The root plugin.json and bundled skills integrate the local engine with Kiro. Se
 ## License and support
 
 Copyright 2026 Cardinal Consulting LLC. Licensed under the [Apache License 2.0](LICENSE). See the [privacy notice](PRIVACY.md). Support: email cardinalcapitaladmin@gmail.com or open an [issue](https://github.com/cardinal-consulting-llc/agentiq/issues). Do not post confidential source code or credentials.
+
+## Cross-platform distribution
+
+- [Kiro Power](KIRO_SETUP.md): import the repository URL.
+- [Claude Code plugin](CLAUDE_SETUP.md): use the Cardinal Consulting marketplace or a local plugin directory.
+- [ChatGPT plugin](CHATGPT_SETUP.md): build the self-contained skills package.
+
+All use the same v0.4.0 engine. Platform activation and public directory reviews remain unverified.
