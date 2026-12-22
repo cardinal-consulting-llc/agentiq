@@ -1,0 +1,14 @@
+# Decision and critic protocol
+Classify A compounder / B reversal / C tactical / event-driven / watch / reject. Keep business quality, valuation, technical quality, event risk and evidence coverage separate. Rank risk-adjusted returns within comparable horizons, independently of entry readiness. No fixed weights were established in source rules: use transparent ordinal comparisons or user-approved weights, disclose tie-breaks, never treat missing data as neutral positive evidence. Scenario expected return = sum(probability × scenario return), only with defensible probabilities summing to one; show downside separately. Avoid false precision. For long entries R/R = (target-entry)/(entry-invalidation); reject nonpositive risk and flag gap/slippage. A 2:1 ratio is a screening convention: the decision engine requires it for Buy-ready, but it does not prove an edge. Compute both at current price and zone cap. Distinguish chart support and valuation ceiling; if no overlap, wait. Use staged entries only conditionally; no averaging down through invalidation. Consider adverse earnings gaps and weekly structural invalidation; stops do not guarantee fills.
+Statuses come from `scripts/decision_engine.py` and the rules in `workflow.md`: Buy-ready, Wait, Hold, Hold (review), Avoid, Invalidated. Insufficient evidence is a Wait blocker, not a separate status. Rank high-quality businesses separately from immediate buys. Compare replacement candidates and cash, concentration and correlated exposures only if holdings are confirmed. Do not default to leverage or personalized allocation.
+## Required output
+As-of date, source coverage, horizon, benchmark, conclusion. Table: ticker, quality rank, return rank, current price, forward/historical P/E, bear/base/bull, 1/3/5-year upside, evidence confidence, support, entry range, trigger, invalidation, T1/T2, R/R, catalyst, status. Omit irrelevant columns for narrow tasks; mark unknowns. Include scenario assumptions, counterarguments, alternative and dated evidence log. Rerank after material events; check post-event follow-through. Decision log: date, thesis, sources, assumptions, trigger, invalidation, forecast, outcome (pending until observed), error attribution.
+## Seven-question critic gate
+1. What independent evidence supports and contradicts the thesis?
+2. What catalyst or cross-asset driver was missed?
+3. Where do price, volume, relative strength, positioning and fundamentals agree/disagree?
+4. Is this a good entry or merely a good company/large drawdown?
+5. What invalidates it and changes the ranking?
+6. What is verified, modeled, stale or unavailable?
+7. What alternative exists, including waiting or cash?
+Recalculate arithmetic, validate units/splits/ADR ratios and inspect source conflicts. Correct or abstain before release. A self-review is not independent external validation; use a separate reviewer if available and report actual execution.

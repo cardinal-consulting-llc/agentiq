@@ -88,3 +88,8 @@ All use the same v0.4.0 engine. Platform activation and public directory reviews
 ## Publisher
 
 Publisher and maintainer: **Cardinal Consulting LLC**. Contact: cardinalcapitaladmin@gmail.com. Packaging release 0.4.1 is a publisher-metadata-only update; the analysis engine remains v0.4.0.
+
+## Other Cardinal plugins in this repository
+
+- [Cardinal Portfolio Lens](plugins/cardinal-portfolio-lens): general stock and portfolio research for individual investors, with no personal recommendations.
+- [Cardinal Adviser Desk](plugins/cardinal-adviser-desk): draft investment research for qualified professionals to review.

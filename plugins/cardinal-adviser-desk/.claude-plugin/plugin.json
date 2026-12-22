@@ -1,0 +1,18 @@
+{
+  "name": "cardinal-adviser-desk",
+  "displayName": "Cardinal Adviser Desk",
+  "description": "Draft investment research for qualified professionals: rankings, scenarios, portfolio risk and forecast tracking, with a named reviewer sign-off tied to each version.",
+  "keywords": [
+    "investment adviser",
+    "portfolio review",
+    "equity research"
+  ],
+  "author": {
+    "name": "Cardinal Consulting LLC",
+    "email": "cardinalcapitaladmin@gmail.com"
+  },
+  "version": "0.8.2",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/cardinal-consulting-llc/agentiq",
+  "privacyPolicyUrl": "https://github.com/cardinal-consulting-llc/agentiq/blob/main/plugins/cardinal-adviser-desk/PRIVACY.md"
+}

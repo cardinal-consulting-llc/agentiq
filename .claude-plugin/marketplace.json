@@ -2,6 +2,8 @@
   "name": "cardinal-consulting",
   "owner": {"name": "Cardinal Consulting LLC", "email": "cardinalcapitaladmin@gmail.com"},
   "plugins": [
-    {"name": "agentiq", "source": {"source": "github", "repo": "cardinal-consulting-llc/agentiq"}, "description": "Analyze and improve agent repositories with reviewable changes."}
+    {"name": "agentiq", "source": {"source": "github", "repo": "cardinal-consulting-llc/agentiq"}, "description": "Analyze and improve agent repositories with reviewable changes."},
+    {"name": "cardinal-portfolio-lens", "source": "./plugins/cardinal-portfolio-lens", "description": "General stock and portfolio research for individual investors: risk, valuation ranges, evidence on both sides, signal tests and a watch dashboard. Gives no personal buy or sell recommendations."},
+    {"name": "cardinal-adviser-desk", "source": "./plugins/cardinal-adviser-desk", "description": "Draft investment research for qualified professionals: rankings, scenarios, portfolio risk and forecast tracking, with a named reviewer sign-off tied to each version."}
   ]
 }

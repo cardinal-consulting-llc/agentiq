@@ -1,0 +1,58 @@
+{
+ "asof": "2031-02-25 16:00 ET, fictional",
+ "items": [
+  {
+   "ticker": "EXAMPLE-A",
+   "price": 89.5,
+   "evidence": "mixed",
+   "filing": "Fictional 10-Q",
+   "scenarios": {
+    "1": [
+     53.7,
+     93.98,
+     116.35
+    ]
+   },
+   "assumptions": "sales growth of 0%, 12% and 20%, with earnings multiples of 14, 22 and 26",
+   "for": [
+    "Orders rose for three quarters"
+   ],
+   "against": [
+    "Two customers are 55% of sales",
+    "Price assumes growth above its five-year average"
+   ],
+   "watch": [
+    "A cut in customer spending plans"
+   ],
+   "event": "Fictional earnings date",
+   "gaps": [
+    "Contract terms are not disclosed"
+   ]
+  },
+  {
+   "ticker": "EXAMPLE-C",
+   "price": 132.38,
+   "evidence": "strong",
+   "filing": "Fictional 10-K",
+   "for": [
+    "Regulated prices make revenue steady"
+   ],
+   "against": [
+    "Debt costs rise when rates rise"
+   ],
+   "watch": [
+    "The next rate decision by its regulator"
+   ]
+  }
+ ],
+ "coverage": {
+  "Prices": {
+   "done": "yes",
+   "note": "Fictional sample data"
+  },
+  "Company filings": {
+   "done": "partly",
+   "note": "EXAMPLE-B not read"
+  }
+ }
+}
