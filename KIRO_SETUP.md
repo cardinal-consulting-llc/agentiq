@@ -17,3 +17,5 @@ From the extracted root:
 
 ## Public deployment prerequisites
 Publish this folder at a public GitHub repository root after reviewing all files. The Apache-2.0 license and privacy notice are included; support is available at cardinalcapitaladmin@gmail.com and [GitHub Issues](https://github.com/cardinal-consulting-llc/agentiq/issues). Submit the URL at https://kiro.dev/registry/submit/?type=power. A Kiro registry listing requires review; the repository URL can be imported separately before listing. Do not claim approval before it occurs.
+
+Publisher: Cardinal Consulting LLC. Contact: cardinalcapitaladmin@gmail.com. Package version 0.4.1; engine version 0.4.0.

@@ -14,3 +14,5 @@ Available commands: /agentiq:scan, /agentiq:audit, /agentiq:extract, /agentiq:re
 Commands use the same three skills and Python engine as Kiro. They do not implement automatic migration, automatic patch application, or a hosted service.
 Use only authorized repositories. Benchmark adapters can execute arbitrary code; run trusted adapters only in a separate isolated environment with explicit approval.
 The launcher and package layout were locally checked; Claude Code runtime activation has not yet been verified.
+
+Publisher: Cardinal Consulting LLC. Contact: cardinalcapitaladmin@gmail.com. Package version 0.4.1; engine version 0.4.0.

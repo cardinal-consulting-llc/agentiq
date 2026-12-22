@@ -84,3 +84,7 @@ Copyright 2026 Cardinal Consulting LLC. Licensed under the [Apache License 2.0](
 - [ChatGPT plugin](CHATGPT_SETUP.md): build the self-contained skills package.
 
 All use the same v0.4.0 engine. Platform activation and public directory reviews remain unverified.
+
+## Publisher
+
+Publisher and maintainer: **Cardinal Consulting LLC**. Contact: cardinalcapitaladmin@gmail.com. Packaging release 0.4.1 is a publisher-metadata-only update; the analysis engine remains v0.4.0.

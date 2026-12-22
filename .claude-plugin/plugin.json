@@ -1,8 +1,11 @@
 {
   "name": "agentiq",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Local-first architecture analysis, skill extraction, refactoring drafts and regression review for AI agent repositories.",
-  "author": {"name": "Cardinal Consulting LLC", "email": "cardinalcapitaladmin@gmail.com"},
+  "author": {
+    "name": "Cardinal Consulting LLC",
+    "email": "cardinalcapitaladmin@gmail.com"
+  },
   "homepage": "https://github.com/cardinal-consulting-llc/agentiq",
   "repository": "https://github.com/cardinal-consulting-llc/agentiq",
   "license": "Apache-2.0"

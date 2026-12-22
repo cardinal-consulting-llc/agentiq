@@ -1,10 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agentiq",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Analyze agent repositories, discover reusable skills, create reviewable refactoring candidates, and benchmark behavioral regressions locally.",
   "author": {
-    "name": "Cardinal Consulting LLC"
+    "name": "Cardinal Consulting LLC",
+    "email": "cardinalcapitaladmin@gmail.com"
   },
   "keywords": [
     "agentiq",
