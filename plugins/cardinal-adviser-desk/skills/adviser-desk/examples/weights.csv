@@ -1,0 +1,5 @@
+ticker,weight,group,shock
+EXAMPLE-A,0.50,chips,-0.40
+EXAMPLE-B,0.30,chips,-0.35
+EXAMPLE-C,0.15,utilities,-0.10
+CASH,0.05,cash,0

@@ -1,0 +1,119 @@
+{
+ "asof": "2031-02-25 16:00 ET, fictional",
+ "benchmark": "EXAMPLE-INDEX",
+ "cash_yield": 0.04,
+ "rank_years": 1,
+ "review": "independent",
+ "stages": {
+  "1": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "2": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "3": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "4": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "5": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "6": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "7": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "8": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  },
+  "9": {
+   "status": "RUN",
+   "note": "Fictional sample"
+  }
+ },
+ "candidates": [
+  {
+   "ticker": "EXAMPLE-A",
+   "held": true,
+   "price": 89.5,
+   "quality": 3,
+   "quality_reason": "Fictional reason for testing",
+   "evidence": "medium",
+   "critic": "pass",
+   "filing": "Fictional 10-Q",
+   "event_risk": "",
+   "scenarios": {
+    "1": [
+     76.08,
+     105.61,
+     120.83
+    ]
+   },
+   "entry": [
+    85.92,
+    90.39
+   ],
+   "invalidation": 83.23,
+   "target": 107.4
+  },
+  {
+   "ticker": "EXAMPLE-B",
+   "held": true,
+   "price": 86.49,
+   "quality": 2,
+   "quality_reason": "Fictional reason for testing",
+   "evidence": "medium",
+   "critic": "pass",
+   "filing": "",
+   "event_risk": "",
+   "scenarios": {
+    "1": [
+     73.52,
+     102.06,
+     116.76
+    ]
+   },
+   "entry": [
+    83.03,
+    87.35
+   ],
+   "invalidation": 80.44,
+   "target": 103.79
+  },
+  {
+   "ticker": "EXAMPLE-C",
+   "held": false,
+   "price": 132.38,
+   "quality": 4,
+   "quality_reason": "Fictional reason for testing",
+   "evidence": "medium",
+   "critic": "pass",
+   "filing": "Fictional 10-Q",
+   "event_risk": "",
+   "scenarios": {
+    "1": [
+     112.52,
+     156.21,
+     178.71
+    ]
+   },
+   "entry": [
+    127.08,
+    133.7
+   ],
+   "invalidation": 123.11,
+   "target": 158.86
+  }
+ ]
+}
