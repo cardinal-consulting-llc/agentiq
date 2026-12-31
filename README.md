@@ -93,4 +93,3 @@ Publisher and maintainer: **Cardinal Consulting LLC**. Contact: cardinalcapitala
 
 - [Cardinal Portfolio Lens](plugins/cardinal-portfolio-lens): general stock and portfolio research for individual investors, with no personal recommendations.
 - [Cardinal Adviser Desk](plugins/cardinal-adviser-desk): draft investment research for qualified professionals to review.
-- [Cardinal Stock Scorecard](plugins/cardinal-stock-scorecard): compares AI stock skills by locking their calls first and grading them later by the same rules.
