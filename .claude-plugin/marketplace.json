@@ -4,6 +4,7 @@
   "plugins": [
     {"name": "agentiq", "source": {"source": "github", "repo": "cardinal-consulting-llc/agentiq"}, "description": "Analyze and improve agent repositories with reviewable changes."},
     {"name": "cardinal-portfolio-lens", "source": "./plugins/cardinal-portfolio-lens", "description": "General stock and portfolio research for individual investors: risk, valuation ranges, evidence on both sides, signal tests and a watch dashboard. Gives no personal buy or sell recommendations."},
-    {"name": "cardinal-adviser-desk", "source": "./plugins/cardinal-adviser-desk", "description": "Draft investment research for qualified professionals: rankings, scenarios, portfolio risk and forecast tracking, with a named reviewer sign-off tied to each version."}
+    {"name": "cardinal-adviser-desk", "source": "./plugins/cardinal-adviser-desk", "description": "Draft investment research for qualified professionals: rankings, scenarios, portfolio risk and forecast tracking, with a named reviewer sign-off tied to each version."},
+    {"name": "cardinal-stock-scorecard", "source": "./plugins/cardinal-stock-scorecard", "description": "Compare AI stock skills fairly. Locks each skill's calls before the outcome, then grades them all by the same fixed rules at 1, 3, 6 and 12 months. Picks no stocks and gives no advice."}
   ]
 }
